@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">CoC Attack Bot</string>
+    <string name="accessibility_service_description">Lets the attack bot tap the screen on your behalf to deploy troops.</string>
+</resources>
